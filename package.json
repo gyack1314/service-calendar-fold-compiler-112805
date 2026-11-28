@@ -7,6 +7,9 @@
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "run:calendar": "node src/cli.mjs run",
+    "compile": "node src/cli.mjs compile",
+    "probe": "node src/cli.mjs probe"
   }
 }
