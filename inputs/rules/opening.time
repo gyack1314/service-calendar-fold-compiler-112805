@@ -1,0 +1,8 @@
+zone Harbor on synthetic/H
+zone Park on synthetic/P
+service desk@Harbor weekly Day0 01:15..01:45 repeated choose
+service late@Harbor weekly Day0 23:30..next 00:30
+service park@Park once Day0 02:00..02:45
+suspend desk local Day0 01:20..01:35 occurrence later
+replace desk by park within suspension
+staff k supports desk, park

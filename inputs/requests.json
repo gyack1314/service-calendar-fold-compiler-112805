@@ -1,0 +1,60 @@
+{
+  "bookings": [
+    {
+      "id": "b1",
+      "service": "desk",
+      "local": 75,
+      "occurrence": "earlier"
+    },
+    {
+      "id": "b2",
+      "service": "desk",
+      "local": 75,
+      "occurrence": "later"
+    },
+    {
+      "id": "b3",
+      "service": "desk",
+      "local": 75
+    },
+    {
+      "id": "b4",
+      "service": "park",
+      "local": 125
+    }
+  ],
+  "revisions": [
+    [
+      "calendar",
+      "opening"
+    ],
+    [
+      "options",
+      "desk"
+    ],
+    [
+      "book",
+      "b1"
+    ],
+    [
+      "book",
+      "b4"
+    ],
+    [
+      "calendar",
+      "change"
+    ],
+    [
+      "options",
+      "desk"
+    ],
+    [
+      "book",
+      "b2"
+    ],
+    [
+      "lookup",
+      "b1"
+    ]
+  ]
+}
